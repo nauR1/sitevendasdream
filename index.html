@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamKey Holdings Properties - Land and Real Estate</title>
+    <meta name="description" content="Premium real estate and land opportunities by DreamKey Holdings.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="public/images/logo.png">
+    <link rel="canonical" href="https://www.dreamkeyholdings.com/">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1920&q=70&auto=format&fit=crop">
+    <meta property="og:title" content="DreamKey Holdings Properties - Land and Real Estate">
+    <meta property="og:description" content="Premium real estate and land opportunities by DreamKey Holdings.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.dreamkeyholdings.com/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=70&auto=format&fit=crop">
+    <meta property="og:image:alt" content="Hero background of land and real estate">
+    <meta property="og:site_name" content="DreamKey Holdings">
+    <meta name="theme-color" content="#1E293B">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="DreamKey Holdings Properties - Land and Real Estate">
+    <meta name="twitter:description" content="Premium real estate and land opportunities by DreamKey Holdings.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=70&auto=format&fit=crop">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        :root {
+            --gold-primary: #B8934A;
+            --gold-light: #C9A865;
+            --navy-dark: #1E293B;
+            --navy-darker: #0F172A;
+            --cream-bg: #F8F6F3;
+        }
+        
+        .bg-gold { background-color: var(--gold-primary); }
+        .bg-navy-darker { background-color: var(--navy-darker); }
+        .bg-cream { background-color: var(--cream-bg); }
+        .text-gold { color: var(--gold-primary); }
+        .text-navy { color: var(--navy-dark); }
+        .hover\:bg-gold-light:hover { background-color: var(--gold-light); }
+        .hover\:text-gold:hover { color: var(--gold-primary); }
+        .hover\:text-gold-light:hover { color: var(--gold-light); }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(30, 41, 59, 0.7), rgba(30, 41, 59, 0.7)),
+                        url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1920&q=70&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .carousel-container {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .carousel-images {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        
+        .carousel-images img {
+            flex: 0 0 100%;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+        
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(184, 147, 74, 0.9);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: all 0.3s;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .carousel-btn:hover {
+            background: rgba(201, 168, 101, 1);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .carousel-btn:focus-visible {
+            outline: 3px solid rgba(184, 147, 74, 0.9);
+            outline-offset: 2px;
+        }
+        
+        .carousel-btn svg {
+            color: white;
+        }
+        
+        .carousel-btn.prev {
+            left: 10px;
+        }
+        
+        .carousel-btn.next {
+            right: 10px;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .price-tag {
+            background: var(--gold-primary);
+        }
+
+
+
+        @media (max-width: 768px) {
+            .hero-bg {
+                background-attachment: scroll;
+                min-height: 400px;
+            }
+            
+            .carousel-images img {
+                aspect-ratio: 16 / 9;
+            }
+            
+            .carousel-btn {
+                width: 32px;
+                height: 32px;
+            }
+            
+            .carousel-btn svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .carousel-images { transition: none; }
+            .card-hover:hover { transform: none; }
+            .carousel-btn:hover { transform: translateY(-50%); }
+        }
+    </style>
+</head>
+<body class="bg-cream">
+    
+    <header class="bg-navy-darker text-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+                <!-- Fixed logo path to use proper URL -->
+                <div class="flex items-center space-x-3">
+                    <img src="public/images/logo.png" alt="DreamKey Holdings" class="h-10 md:h-12 w-auto">
+                </div>
+                <div class="flex items-center space-x-4 md:space-x-6">
+                    <nav aria-label="Primary" class="hidden md:flex space-x-6">
+                        <a href="#" class="hover:text-gold transition">Home</a>
+                        <a href="#imoveis" class="hover:text-gold transition">Properties</a>
+                        <a href="https://www.dreamkeyholdings.com/#contact" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition">Contact</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-bg min-h-[500px] flex items-center justify-center text-white px-4">
+        <div class="container mx-auto text-center">
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold mb-4">Find Your Ideal Land</h1>
+            <p class="text-lg sm:text-xl md:text-2xl mb-8 text-gold-light">The best opportunities in properties and land</p>
+            <a href="#imoveis" class="inline-block bg-gold hover:bg-gold-light text-white font-semibold px-6 md:px-8 py-3 md:py-4 rounded-full transition transform hover:scale-105 shadow-lg">
+                View Available Properties
+            </a>
+        </div>
+    </section>
+
+    <section id="imoveis" class="container mx-auto px-4 py-12 md:py-16">
+        <div class="text-center mb-8 md:mb-12">
+            <h3 class="text-2xl sm:text-3xl md:text-4xl font-bold text-navy mb-4">Featured Properties</h3>
+            <p class="text-gray-600 text-base md:text-lg">Check out our exclusive selection of lands and properties</p>
+        </div>
+        
+        <div id="properties-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"></div>
+        <noscript>
+            <p class="text-center text-gray-600 mt-6">Please enable JavaScript to view property listings.</p>
+        </noscript>
+    </section>
+
+    <footer class="bg-navy-darker text-white py-8 md:py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div class="text-center md:text-left">
+                    <img src="public/images/logo.png" alt="DreamKey Holdings" class="h-12 md:h-16 w-auto mb-4 mx-auto md:mx-0" loading="lazy">
+                    <p class="text-gray-300 text-sm">Building Dreams, Creating Value</p>
+                </div>
+                
+                <div class="text-center md:text-left">
+                    <h5 class="text-gold font-bold text-lg mb-4">Contact</h5>
+                    <div class="space-y-2 text-gray-300 text-sm">
+                        <p>5749 WESTGATE DR STE 310</p>
+                        <p>ORLANDO, FL 32835</p>
+                        <p class="mt-3">+1 (305) 720-3907</p>
+                        <p>info@dreamkeyholdings.com</p>
+                    </div>
+                </div>
+                
+                <!-- Links -->
+                <div class="text-center md:text-left">
+                    <h5 class="text-gold font-bold text-lg mb-4">Quick Links</h5>
+                    <div class="space-y-2">
+                        <a href="https://www.dreamkeyholdings.com/" target="_blank" rel="noopener noreferrer" class="block text-gray-300 hover:text-gold transition text-sm">Main Website</a>
+                        <a href="https://www.dreamkeyholdings.com/#contact" target="_blank" rel="noopener noreferrer" class="block text-gray-300 hover:text-gold transition text-sm">Contact Us</a>
+                        <a href="#imoveis" class="block text-gray-300 hover:text-gold transition text-sm">Properties</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6 md:pt-8 text-center text-gray-400 text-xs md:text-sm">
+                <p>&copy; 2025 DreamKey Holdings. Designed By <a href="https://instagram.com/deed_system" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-gold-light transition">@Deed_System</a>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+<script>
+
+const propertiesData = [
+  {
+    title: 'Premium Rural Land',
+    price: 450000, currency: 'BRL',
+    size: 5000, sizeUnit: 'm²',
+    location: 'Countryside, São Paulo State',
+    description: 'Large plot with privileged view, ideal for a country house or investment.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80', alt: 'Rural Land' },
+      { src: 'https://images.unsplash.com/photo-1566654410571-14a2ab7ecf5f?w=800&q=80', alt: 'Land View' },
+      { src: 'https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800&q=80', alt: 'Sunset' }
+    ]
+  },
+  {
+    title: 'Modern Luxury House',
+    price: 1850000, currency: 'BRL',
+    size: 320, sizeUnit: 'm² built',
+    location: 'Gated Community, Alphaville',
+    description: 'Modern house with 4 suites, pool, barbecue and high-end finishes.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80', alt: 'Modern House' },
+      { src: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80', alt: 'House Interior' },
+      { src: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80', alt: 'Garden' }
+    ]
+  },
+  {
+     title: 'Central Urban Lot',
+     price: 280000, currency: 'BRL',
+     size: 450, sizeUnit: 'm²',
+     location: 'Downtown, Campinas - SP',
+     description: 'Flat lot in a prime area, close to shops and schools. Great investment opportunity.',
+     link: 'https://www.dreamkeyholdings.com/#contact',
+     images: [
+       { src: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80', alt: 'Urban Land' },
+       { src: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80', alt: 'Nature' },
+       { src: 'https://images.unsplash.com/photo-1499346030926-9a72daac6c63?w=800&q=80', alt: 'City Street' }
+     ]
+   },
+  {
+    title: 'Family Residence',
+    price: 720000, currency: 'BRL',
+    size: 180, sizeUnit: 'm² built',
+    location: 'Residential Neighborhood, São José',
+    description: 'Spacious house with 3 bedrooms, large backyard and garage for 2 cars. Perfect for families.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80', alt: 'Elegant House' },
+      { src: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80', alt: 'Living Room' },
+      { src: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=800&q=80', alt: 'Kitchen' }
+    ]
+  },
+  {
+    title: 'Productive Farm',
+    price: 3200000, currency: 'BRL',
+    size: 50, sizeUnit: 'hectares',
+    location: 'Countryside, Minas Gerais',
+    description: 'Complete farm with main house, rural facilities and springs. Ideal for agribusiness.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1589664358652-681b8f6bbd0f?w=800&q=80', alt: 'Farm' },
+      { src: 'https://images.unsplash.com/photo-1516641051054-99049fed747ef?w=800&q=80', alt: 'Fields' },
+      { src: 'https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=800&q=80', alt: 'Trees' }
+    ]
+  },
+  {
+    title: 'Ocean View Apartment',
+    price: 950000, currency: 'BRL',
+    size: 145, sizeUnit: 'm²',
+    location: 'Seafront, Guarujá - SP',
+    description: 'High-standard apartment with panoramic sea view, 3 suites and gourmet area.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80', alt: 'Apartment' },
+      { src: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80', alt: 'Apartment View' },
+      { src: 'https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?w=800&q=80', alt: 'Balcony' }
+    ]
+  },
+  {
+    title: 'Commercial Building',
+    price: 2400000, currency: 'USD',
+    size: 850, sizeUnit: 'm² built',
+    location: 'Business District, São Paulo',
+    description: 'Modern commercial building with parking, elevators and premium finishes. Great for corporate headquarters.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=800&q=80', alt: 'Commercial Property' },
+      { src: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80', alt: 'Office Space' },
+      { src: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80', alt: 'Business Area' }
+    ]
+  },
+  {
+    title: 'Beachfront Land',
+    price: 1650000, currency: 'USD',
+    size: 2500, sizeUnit: 'm²',
+    location: 'Beachfront, Florianópolis - SC',
+    description: 'Exclusive beachfront land with direct beach access. Perfect for luxury resort or private estate development.',
+    link: 'https://www.dreamkeyholdings.com/#contact',
+    images: [
+      { src: 'https://images.unsplash.com/photo-1628624747186-a49cf60b2831?w=800&q=80', alt: 'Beachfront Land' },
+      { src: 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80', alt: 'Beach View' },
+      { src: 'https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=800&q=80', alt: 'Sunset Beach' }
+    ]
+  },
+  {
+     title: 'Luxury Villa',
+     priceText: '$3,850,000',
+     sizeText: '580 m² built',
+     location: 'Exclusive Condominium, Brasília',
+     description: 'Spectacular luxury villa with 6 suites, cinema room, wine cellar, infinity pool and panoramic views.',
+     link: 'https://www.dreamkeyholdings.com/#contact',
+     images: [
+       { src: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80', alt: 'Luxury Villa' },
+       { src: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80', alt: 'Villa Garden' },
+       { src: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800&q=80', alt: 'Pool Area' }
+     ]
+   },
+   {
+     title: 'Mountain Retreat Cabin',
+     price: 780000, currency: 'USD',
+     size: 230, sizeUnit: 'm² built',
+     location: 'Serra da Mantiqueira, MG',
+     description: 'Cozy cabin with panoramic mountain views, fireplace, large deck and natural surroundings.',
+     link: 'https://www.dreamkeyholdings.com/#contact',
+     images: [
+       { src: 'https://images.unsplash.com/photo-1505691723518-36a5ac3b2faa?w=800&q=80', alt: 'Mountain Cabin' },
+       { src: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80', alt: 'Mountain View' },
+       { src: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80', alt: 'Wooden Deck' }
+     ]
+   },
+   {
+     title: 'Riverfront Ranch',
+     price: 2150000, currency: 'BRL',
+     size: 120, sizeUnit: 'hectares',
+     location: 'Vale do Paraíba, SP',
+     description: 'Expansive ranch with river access, pastures, main house and complete rural infrastructure.',
+     link: 'https://www.dreamkeyholdings.com/#contact',
+     images: [
+       { src: 'https://images.unsplash.com/photo-1470777631808-87d3da3d1e0c?w=800&q=80', alt: 'Ranch' },
+       { src: 'https://images.unsplash.com/photo-1465402241054-5f9293bca2ab?w=800&q=80', alt: 'Pasture' },
+       { src: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80', alt: 'River View' }
+     ]
+   },
+   {
+     title: 'City Penthouse',
+     price: 5200000, currency: 'BRL',
+     size: 320, sizeUnit: 'm² built',
+     location: 'Downtown, São Paulo - SP',
+     description: 'Luxury penthouse with rooftop terrace, jacuzzi, floor-to-ceiling windows and skyline view.',
+     link: 'https://www.dreamkeyholdings.com/#contact',
+     images: [
+       { src: 'https://images.unsplash.com/photo-1499951360447-5c5c66abf37b?w=800&q=80', alt: 'Penthouse Interior' },
+       { src: 'https://images.unsplash.com/photo-1505691723518-36a5ac3b2faa?w=800&q=80', alt: 'Rooftop Terrace' },
+       { src: 'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800&q=80', alt: 'City Skyline' }
+     ]
+   }
+ ];
+
+const LOCALE = 'en-US';
+function formatPrice(amount) {
+  if (amount == null || Number.isNaN(Number(amount))) return '';
+  try {
+    // Sempre exibir com símbolo de dólar, sem conversão de valor
+    return new Intl.NumberFormat(LOCALE, { style: 'currency', currency: 'USD' }).format(Number(amount));
+  } catch {
+    return `$${Number(amount).toLocaleString(LOCALE)}`;
+  }
+}
+function formatSize(value) {
+  if (value == null || Number.isNaN(Number(value))) return '';
+  return new Intl.NumberFormat(LOCALE).format(Number(value));
+}
+function buildUnsplashUrl(src, width) {
+  try {
+    const url = new URL(src);
+    if (url.hostname.includes('images.unsplash.com')) {
+      const params = url.searchParams;
+      params.set('w', String(width || 800));
+      params.set('q', '70');
+      params.set('auto', 'format');
+      params.set('fit', 'crop');
+      return url.toString();
+    }
+  } catch {}
+  return src;
+}
+function buildUnsplashSrcset(src) {
+  try {
+    const url = new URL(src);
+    if (url.hostname.includes('images.unsplash.com')) {
+      const make = (w) => {
+        const u = new URL(url.toString());
+        u.searchParams.set('w', String(w));
+        u.searchParams.set('q', '70');
+        u.searchParams.set('auto', 'format');
+        u.searchParams.set('fit', 'crop');
+        return `${u.toString()} ${w}w`;
+      };
+      return `${make(400)}, ${make(800)}`;
+    }
+  } catch {}
+  return '';
+}
+
+function renderProperties() {
+  const container = document.getElementById('properties-grid');
+  if (!container) return;
+  container.innerHTML = propertiesData.map((p, idx) => {
+    const placeholder = 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=70&auto=format&fit=crop';
+    const safeImages = Array.isArray(p.images)
+      ? p.images.filter(img => img && img.src)
+      : [];
+    if (safeImages.length === 0) {
+      safeImages.push({ src: placeholder, alt: `${p.title} image` });
+    }
+    const imagesHtml = safeImages.map(img => {
+      const optimizedSrc = buildUnsplashUrl(img.src, 800);
+      const srcset = buildUnsplashSrcset(img.src);
+      const sizes = srcset ? '(max-width: 640px) 100vw, 50vw' : '';
+      return `<img src="${optimizedSrc}" ${srcset ? `srcset="${srcset}" sizes="${sizes}"` : ''} alt="${img.alt || p.title}" loading="lazy" decoding="async">`;
+    }).join('');
+    const priceHtml = p.priceText ? `${p.priceText}` : `${formatPrice(p.price)}`;
+    const sizeHtml = p.sizeText ? `${p.sizeText}` : `${formatSize(p.size)} ${p.sizeUnit || ''}`;
+    return `
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+      <div class="carousel-container" data-carousel="${idx}" role="group" aria-roledescription="carousel">
+        <div class="carousel-images" aria-live="polite">${imagesHtml}</div>
+        <button class="carousel-btn prev" aria-label="Previous image">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+          </svg>
+        </button>
+        <button class="carousel-btn next" aria-label="Next image">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="p-6">
+        <h4 class="text-2xl font-bold text-navy mb-3">${p.title}</h4>
+        <div class="price-tag text-white text-2xl font-bold py-3 px-4 rounded-lg mb-4 inline-block">${priceHtml}</div>
+        <p class="text-gray-600 mb-2"><strong>Size:</strong> ${sizeHtml}</p>
+        <p class="text-gray-600 mb-4"><strong>Location:</strong> ${p.location}</p>
+        <p class="text-gray-500 mb-6 text-sm">${p.description}</p>
+        <a href="${p.link}" target="_blank" class="block w-full bg-gold hover:bg-gold-light text-white text-center font-semibold py-3 rounded-lg transition transform hover:scale-105">More Information</a>
+      </div>
+    </div>`;
+  }).join('');
+
+  container.querySelectorAll('.carousel-images img').forEach(img => {
+    img.addEventListener('error', () => {
+      img.src = 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=70&auto=format&fit=crop';
+    }, { once: true });
+  });
+}
+
+
+function moveCarousel(id, direction) {
+  const container = document.querySelector(`.carousel-container[data-carousel="${id}"]`);
+  if (!container) return;
+  const track = container.querySelector('.carousel-images');
+  const total = track.children.length;
+  let idx = parseInt(container.dataset.index || '0', 10);
+  idx = (idx + direction + total) % total;
+  container.dataset.index = String(idx);
+  track.style.transform = `translateX(-${idx * 100}%)`;
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderProperties();
+
+  const grid = document.getElementById('properties-grid');
+  if (grid) {
+    grid.addEventListener('click', (e) => {
+      const btn = e.target.closest('.carousel-btn');
+      if (!btn) return;
+      const container = btn.closest('.carousel-container');
+      if (!container) return;
+      const id = Number(container.getAttribute('data-carousel'));
+      const dir = btn.classList.contains('prev') ? -1 : 1;
+      moveCarousel(id, dir);
+    });
+
+    grid.addEventListener('keydown', (e) => {
+      const container = e.target.closest && e.target.closest('.carousel-container');
+      if (!container) return;
+      const id = Number(container.getAttribute('data-carousel'));
+      if (e.key === 'ArrowLeft') moveCarousel(id, -1);
+      if (e.key === 'ArrowRight') moveCarousel(id, 1);
+    });
+  }
+
+  document.querySelectorAll('.carousel-container').forEach(container => {
+    container.dataset.index = container.dataset.index || '0';
+    let startX = 0;
+    container.addEventListener('touchstart', e => {
+      startX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    container.addEventListener('touchend', e => {
+      const endX = e.changedTouches[0].clientX;
+      const dx = endX - startX;
+      if (Math.abs(dx) > 40) {
+        const id = Number(container.getAttribute('data-carousel'));
+        moveCarousel(id, dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+  });
+});
+</script>
+</body>
+</html>
